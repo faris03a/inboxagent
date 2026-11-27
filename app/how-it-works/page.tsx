@@ -1,44 +1,51 @@
 import type { Metadata } from "next";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
-import Steps from "@/components/sections/how/Steps";
-import HowCTA from "@/components/sections/how/HowCTA";
-import GradientBlob from "@/components/GradientBlob";
+import PageHero from "@/components/shared/PageHero";
+import SetupTimeline from "@/components/how/SetupTimeline";
+import CTABand from "@/components/shared/CTABand";
 
 export const metadata: Metadata = {
   title: "How it works",
-  description: "From connected inbox to auto-reply in five steps.",
-  openGraph: {
-    title: "How InboxAgent works",
-    description: "Connect, teach, and go live in a day.",
-  },
+  description:
+    "Connect your inbox, teach it your policies, run it in shadow mode, then put safe ticket types on autopilot. Most teams are set up in an afternoon.",
+  alternates: { canonical: "/how-it-works" },
 };
+
+const QUICK = [
+  { v: "~45 min", l: "Hands-on setup time" },
+  { v: "Night 1", l: "Shadow mode starts" },
+  { v: "Week 1", l: "First intents on autopilot" },
+];
 
 export default function HowItWorksPage() {
   return (
     <>
-      <Nav activePage="how-it-works" />
-      <main>
-        <section className="relative overflow-hidden">
-          <GradientBlob className="-top-40 left-1/2 -translate-x-1/2" color="rgba(155,221,255,0.25)" size={600} />
-          <div className="relative mx-auto max-w-4xl px-4 md:px-8 pt-24 md:pt-32 pb-10 text-center">
-            <p className="text-primary text-sm font-semibold uppercase tracking-wider">How it works</p>
-            <h1 className="font-headline font-extrabold text-4xl md:text-6xl leading-tight text-glow mt-3">
-              Five steps.
-              <br />
-              <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">
-                One day.
-              </span>
-            </h1>
-            <p className="mt-5 text-on-surface-variant text-lg max-w-xl mx-auto">
-              No training courses. No six-figure consultants. Just OAuth, SOPs, and go.
-            </p>
-          </div>
-        </section>
-        <Steps />
-        <HowCTA />
-      </main>
-      <Footer />
+      <PageHero
+        kicker="How it works"
+        segments={[
+          { text: "From connected inbox to" },
+          { text: "autopilot", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
+          { text: "in an afternoon." },
+        ]}
+        intro="No migration, no training course, no consultants. Five steps — and you stay in control of every one of them."
+      >
+        <dl className="mt-12 grid max-w-[720px] grid-cols-3 gap-6 border-t border-fg/10 pt-8">
+          {QUICK.map((q) => (
+            <div key={q.l}>
+              <dt className="sr-only">{q.l}</dt>
+              <dd className="text-[clamp(1.6rem,3vw,2.4rem)] font-semibold leading-none tracking-[-0.045em]">{q.v}</dd>
+              <dd className="mt-2 text-[13.5px] text-muted">{q.l}</dd>
+            </div>
+          ))}
+        </dl>
+      </PageHero>
+      <SetupTimeline />
+      <CTABand
+        kicker="Your first night shift"
+        segments={[
+          { text: "Connect tonight." },
+          { text: "Read the report at 7.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
+        ]}
+      />
     </>
   );
 }

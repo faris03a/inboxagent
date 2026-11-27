@@ -1,49 +1,30 @@
 import type { Metadata } from "next";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
-import PresetGrid from "@/components/sections/presets/PresetGrid";
-import CustomCTA from "@/components/sections/presets/CustomCTA";
-import GradientBlob from "@/components/GradientBlob";
-import Reveal from "@/components/Reveal";
+import PageHero from "@/components/shared/PageHero";
+import PresetGallery from "@/components/presets/PresetGallery";
+import CustomPresetCTA from "@/components/presets/CustomPresetCTA";
+import CTABand from "@/components/shared/CTABand";
 
 export const metadata: Metadata = {
   title: "Presets",
-  description: "Pre-built InboxAgent configurations for every industry.",
-  openGraph: {
-    title: "InboxAgent Presets",
-    description: "Start from a template. Ship today.",
-  },
+  description:
+    "Ready-made InboxAgent setups for DTC brands, subscription boxes, SaaS, marketplaces and service businesses — intents, policies and integrations pre-wired.",
+  alternates: { canonical: "/presets" },
 };
 
 export default function PresetsPage() {
   return (
     <>
-      <Nav activePage="presets" />
-      <main>
-        <section className="relative overflow-hidden">
-          <GradientBlob
-            className="-top-40 left-1/2 -translate-x-1/2"
-            color="rgba(255,175,211,0.25)"
-            size={600}
-          />
-          <Reveal className="relative mx-auto max-w-4xl px-4 md:px-8 pt-24 md:pt-32 pb-10 text-center">
-            <p className="text-primary text-sm font-semibold uppercase tracking-wider">Presets</p>
-            <h1 className="font-headline font-extrabold text-4xl md:text-6xl leading-tight text-glow mt-3">
-              Turn-key agents.
-              <br />
-              <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">
-                Zero blank page.
-              </span>
-            </h1>
-            <p className="mt-5 text-on-surface-variant text-lg max-w-xl mx-auto">
-              Every preset ships with intents, policies, and integrations pre-wired.
-            </p>
-          </Reveal>
-        </section>
-        <PresetGrid />
-        <CustomCTA />
-      </main>
-      <Footer />
+      <PageHero
+        kicker="Presets"
+        segments={[
+          { text: "Start from a preset." },
+          { text: "Ship by dinner.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
+        ]}
+        intro="Each preset ships with intents, policies, tone and integrations pre-wired for your kind of business. Tweak anything — or nothing at all."
+      />
+      <PresetGallery />
+      <CustomPresetCTA />
+      <CTABand />
     </>
   );
 }

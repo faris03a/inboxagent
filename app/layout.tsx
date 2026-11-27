@@ -1,44 +1,71 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
-import { ModalProvider } from "@/components/ModalProvider";
-import CursorGlow from "@/components/CursorGlow";
+import Providers from "./providers";
+import Nav from "@/components/layout/Nav";
+import Footer from "@/components/layout/Footer";
+import { site } from "@/lib/site";
+
+const sans = Geist({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
+const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+const serif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://inboxagent.example"),
+  metadataBase: new URL(site.url),
   title: {
-    default: "InboxAgent | Fire your customer service VA",
-    template: "%s | InboxAgent",
+    default: site.title,
+    template: "%s — InboxAgent",
   },
-  description:
-    "InboxAgent is the AI customer service agent that replies, refunds, and resolves tickets while you sleep.",
+  description: site.description,
+  applicationName: site.name,
+  keywords: [
+    "AI customer support",
+    "AI support agent",
+    "Shopify customer service",
+    "helpdesk automation",
+    "Zendesk AI",
+    "Gorgias alternative",
+    "customer service automation",
+  ],
   openGraph: {
-    title: "InboxAgent",
-    description:
-      "The AI customer service agent that replaces your VA and never sleeps.",
     type: "website",
+    siteName: site.name,
+    title: site.title,
+    description: site.tagline,
+    url: "/",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.tagline,
+  },
+  alternates: { canonical: "/" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#090A0E",
+  colorScheme: "dark light",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="selection:bg-primary selection:text-on-primary font-body text-on-background bg-background">
-        <ModalProvider>
-          <CursorGlow />
-          {children}
-        </ModalProvider>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${sans.variable} ${mono.variable} ${serif.variable}`}
+    >
+      <body className="day">
+        <Providers>
+          <Nav />
+          <main id="main">{children}</main>
+          <Footer />
+        </Providers>
       </body>
     </html>
   );

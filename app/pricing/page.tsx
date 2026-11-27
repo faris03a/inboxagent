@@ -1,42 +1,36 @@
 import type { Metadata } from "next";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
-import Pricing from "@/components/sections/home/Pricing";
-import PricingFAQ from "@/components/sections/pricing/PricingFAQ";
-import GradientBlob from "@/components/GradientBlob";
+import PageHero from "@/components/shared/PageHero";
+import PricingPlans from "@/components/shared/PricingPlans";
+import CompareTable from "@/components/pricing/CompareTable";
+import PricingFAQ from "@/components/pricing/PricingFAQ";
+import CTABand from "@/components/shared/CTABand";
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: "Plans that scale with your ticket volume, not your headcount.",
-  openGraph: {
-    title: "InboxAgent Pricing",
-    description: "Pay less than one VA. Handle ten times the volume.",
-  },
+  description:
+    "Simple plans priced by ticket volume, not seats. Starter $99, Growth $399, Scale $1,299 a month. 14-day free trial, no credit card.",
+  alternates: { canonical: "/pricing" },
 };
 
 export default function PricingPage() {
   return (
     <>
-      <Nav activePage="pricing" />
-      <main>
-        <section className="relative overflow-hidden">
-          <GradientBlob className="-top-40 -left-20" color="rgba(107,255,193,0.18)" size={500} />
-          <GradientBlob className="-top-40 -right-20" color="rgba(155,221,255,0.25)" size={500} />
-          <div className="relative mx-auto max-w-4xl px-4 md:px-8 pt-24 md:pt-32 pb-4 text-center">
-            <p className="text-primary text-sm font-semibold uppercase tracking-wider">Pricing</p>
-            <h1 className="font-headline font-extrabold text-4xl md:text-6xl leading-tight text-glow mt-3">
-              Simple.
-              <br />
-              <span className="bg-gradient-to-r from-primary via-secondary to-tertiary bg-clip-text text-transparent">
-                Scales with you.
-              </span>
-            </h1>
-          </div>
-        </section>
-        <Pricing />
-        <PricingFAQ />
-      </main>
-      <Footer />
+      <PageHero
+        kicker="Pricing"
+        segments={[
+          { text: "Costs less than one hire." },
+          { text: "Works all three shifts.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
+        ]}
+        intro="Pay for the tickets the agent handles — not for the people on your team. Every plan starts with a 14-day free trial, no credit card."
+      />
+      <section className="day bg-bg pb-8" aria-label="Plans">
+        <div className="mx-auto max-w-site px-5 sm:px-8">
+          <PricingPlans />
+        </div>
+      </section>
+      <CompareTable />
+      <PricingFAQ />
+      <CTABand />
     </>
   );
 }
