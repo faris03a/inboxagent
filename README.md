@@ -1,7 +1,7 @@
 # InboxAgent
 
-Marketing site for **InboxAgent**, an AI customer-support agent that answers, refunds and resolves tickets overnight —
-so the team wakes up to inbox zero.
+Marketing site for **InboxAgent**, an AI customer-support agent that answers, refunds and resolves tickets overnight, so
+the team wakes up to inbox zero.
 
 The site is built around one idea, **the night shift**. The page reads like a single night: it opens at 2 AM with the
 agent working live in the hero, the sky turns from night to dawn as you scroll, and the story lands at 7:00 AM on

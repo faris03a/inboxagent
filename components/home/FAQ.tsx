@@ -9,11 +9,11 @@ import { useModals } from "@/components/modals/ModalProvider";
 const ITEMS: QA[] = [
   {
     q: "Will it really replace my support VA?",
-    a: "For most stores it handles 60–80% of tickets end to end — order status, returns, refunds within your limits, address changes, product questions. The rest arrive as drafts your team approves in a click. Most customers keep one person for the judgment calls and stop hiring for volume.",
+    a: "For most stores it handles 60 to 80% of tickets end to end: order status, returns, refunds within your limits, address changes and product questions. The rest arrive as drafts your team approves in a click. Most customers keep one person for the judgment calls and stop hiring for volume.",
   },
   {
     q: "What happens when the agent isn't sure?",
-    a: "It doesn't guess. Below your confidence threshold — or whenever a rule says so (refunds over $50, chargeback language, VIP customers) — it writes a draft, explains its reasoning and flags it for a human. Nothing in a gray area is ever sent on its own.",
+    a: "It doesn't guess. When it's below your confidence threshold, or whenever a rule says so (refunds over $50, chargeback language, VIP customers), it writes a draft, explains its reasoning and flags it for a human. Nothing in a gray area is ever sent on its own.",
   },
   {
     q: "How long does setup take?",
@@ -21,11 +21,11 @@ const ITEMS: QA[] = [
   },
   {
     q: "Will customers know they're talking to AI?",
-    a: "That's your call. You can sign replies as your team or add a short AI disclosure — we recommend being transparent and make it a single toggle. Either way, replies are written in your brand voice and customers can always reach a human.",
+    a: "That's your call. You can sign replies as your team or add a short AI disclosure. We recommend being transparent and make it a single toggle. Either way, replies are written in your brand voice and customers can always reach a human.",
   },
   {
     q: "Can it issue refunds on its own?",
-    a: "Only inside the limits you set — for example up to $50, within 30 days, once per customer. Anything above a limit becomes a draft with a recommended action. Every refund is logged and can be reversed for 24 hours.",
+    a: "Only inside the limits you set, for example up to $50, within 30 days, once per customer. Anything above a limit becomes a draft with a recommended action. Every refund is logged and can be reversed for 24 hours.",
   },
   {
     q: "Which tools does it work with?",
@@ -33,7 +33,7 @@ const ITEMS: QA[] = [
   },
   {
     q: "Is my customer data used to train AI models?",
-    a: "No. Your data is never used to train general-purpose models — ours or anyone else's. It's encrypted in transit and at rest, isolated per workspace, and you can delete it at any time. Details on the Security page.",
+    a: "No. Your data is never used to train general-purpose models, ours or anyone else's. It's encrypted in transit and at rest, isolated per workspace, and you can delete it at any time. Details on the Security page.",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function FAQ() {
           </div>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-[360px] text-[16px] leading-relaxed text-fg/65">
-              Still on the fence? Talk to a human. Yes — a real one, with opinions about refund policies.
+              Still on the fence? Talk to a human. Yes, a real one, with opinions about refund policies.
             </p>
             <Button variant="outline" className="mt-7" arrow onClick={() => openContact("human")}>
               Ask a human

@@ -59,7 +59,7 @@ export default function Integrations() {
           </div>
           <Reveal delay={0.1}>
             <p className="max-w-[460px] text-[17px] leading-[1.65] text-fg/65 lg:ml-auto">
-              Two-click OAuth. No code, no IT ticket, no migration. InboxAgent reads from — and acts inside — the
+              Two-click OAuth. No code, no IT ticket, no migration. InboxAgent reads from, and acts inside, the
               tools your team already uses.
             </p>
           </Reveal>

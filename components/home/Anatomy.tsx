@@ -14,12 +14,12 @@ const STEPS = [
   {
     k: "Read",
     title: "Reads every channel",
-    body: "Email, Instagram DMs, WhatsApp and your helpdesk land in one queue — threads, attachments and order numbers included.",
+    body: "Email, Instagram DMs, WhatsApp and your helpdesk land in one queue, with threads, attachments and order numbers included.",
   },
   {
     k: "Understand",
     title: "Understands what they actually want",
-    body: "Intent, urgency and mood — not keyword matching. “Still hasn't arrived” and “where's my stuff” are the same question.",
+    body: "It reads intent, urgency and mood instead of matching keywords. “Still hasn't arrived” and “where's my stuff” are the same question.",
   },
   {
     k: "Look up",
@@ -29,12 +29,12 @@ const STEPS = [
   {
     k: "Act",
     title: "Takes action, inside your rules",
-    body: "Refunds, exchanges, address edits, subscription skips — only within the limits you set. Anything above them becomes a draft.",
+    body: "Refunds, exchanges, address edits, subscription skips, but only within the limits you set. Anything above them becomes a draft.",
   },
   {
     k: "Reply",
     title: "Replies in your voice",
-    body: "Warm, concise and signed like your team. Customers get a real answer in seconds — and they usually say thank you.",
+    body: "Warm, concise and signed like your team. Customers get a real answer in seconds, and they usually say thank you.",
   },
 ];
 
@@ -105,7 +105,7 @@ function UnderstandVisual() {
           Hi! I ordered the Ridge daypack last Monday (
           <mark className="rounded bg-[#FFE2D6] px-1 text-ink">#4471</mark>) and{" "}
           <mark className="rounded bg-[#FFE2D6] px-1 text-ink">tracking hasn&apos;t moved in 3 days</mark>. I need it for a{" "}
-          <mark className="rounded bg-[#FFE2D6] px-1 text-ink">trip on Saturday</mark> — can you check?
+          <mark className="rounded bg-[#FFE2D6] px-1 text-ink">trip on Saturday</mark>. Can you check?
         </p>
       </Card>
       <div className="mt-3 grid grid-cols-2 gap-2.5">
@@ -278,7 +278,7 @@ function ReplyVisual() {
             <span className="font-mono text-[11px] text-muted">02:13 AM</span>
           </div>
           <p className="mt-3 text-[15px] leading-[1.65]">
-            Hi Sarah! Good news — your Ridge daypack is with UPS in Columbus and arrives <strong>Thursday</strong>, two
+            Hi Sarah! Good news: your Ridge daypack is with UPS in Columbus and arrives <strong>Thursday</strong>, two
             days before your trip. I&apos;ll keep an eye on it for you.
           </p>
           <div className="mt-4 flex flex-wrap gap-1.5">
@@ -297,7 +297,7 @@ function ReplyVisual() {
         className="ml-auto w-[85%]"
       >
         <div className="rounded-2xl rounded-tr-md bg-ink p-4 text-paper">
-          <p className="text-[14.5px]">omg that was fast — thank you!! 🙏</p>
+          <p className="text-[14.5px]">omg that was fast, thank you!! 🙏</p>
           <div className="mt-2 flex items-center justify-between">
             <span className="flex gap-0.5 text-[#FF7A4D]">
               {Array.from({ length: 5 }, (_, i) => (

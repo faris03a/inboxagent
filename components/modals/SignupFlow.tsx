@@ -21,7 +21,7 @@ const HELPDESKS: { id: string; label: string; brand?: BrandKey }[] = [
   { id: "other", label: "Something else" },
 ];
 
-const VOLUMES = ["Under 500", "500 – 2k", "2k – 10k", "10k +"];
+const VOLUMES = ["Under 500", "500 to 2k", "2k to 10k", "10k +"];
 
 export default function SignupFlow({
   plan,
@@ -64,7 +64,7 @@ export default function SignupFlow({
   const finish = async (e: FormEvent) => {
     e.preventDefault();
     const next: typeof errors = {};
-    if (!helpdesk) next.helpdesk = "Pick one — you can connect more later.";
+    if (!helpdesk) next.helpdesk = "Pick one. You can connect more later.";
     if (!volume) next.volume = "A rough guess is fine.";
     setErrors(next);
     if (Object.keys(next).length) return;

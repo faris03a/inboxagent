@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { loadGoogleFont, OgMark } from "@/lib/og";
 
-export const alt = "InboxAgent — Wake up to inbox zero. The AI support agent that works the night shift.";
+export const alt = "InboxAgent: Wake up to inbox zero. The AI support agent that works the night shift.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

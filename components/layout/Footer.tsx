@@ -50,7 +50,7 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-5 max-w-[300px] text-[15px] leading-relaxed text-muted">
-              The AI support agent that works the night shift — so you can wake up to inbox zero.
+              The AI support agent that works the night shift, so you can wake up to inbox zero.
             </p>
             <div className="mt-6 inline-flex items-center gap-2.5 rounded-full border border-fg/10 px-3.5 py-2 font-mono text-[11.5px] text-fg/70">
               <span className="relative flex h-2 w-2">

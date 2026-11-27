@@ -18,8 +18,8 @@ export default function CustomPresetCTA() {
                 <span className="font-serif font-normal italic tracking-[-0.01em]">We&apos;ll build yours.</span>
               </h2>
               <p className="mt-4 max-w-[560px] text-[16px] leading-relaxed text-fg/65">
-                Tell us what you sell and what lands in your inbox. We&apos;ll draft a preset for your business —
-                usually within 48 hours, free during your trial.
+                Tell us what you sell and what lands in your inbox. We&apos;ll draft a preset for your business,
+                usually within 48 hours and free during your trial.
               </p>
             </div>
             <Button size="lg" variant="solid" arrow onClick={() => openContact("custom")}>

@@ -37,7 +37,7 @@ export default function TermsPage() {
       <ul>
         <li>Configure limits and approvals that match your own policies.</li>
         <li>Don&apos;t use the service to send spam, deceive customers or break the law.</li>
-        <li>Review the agent&apos;s activity log regularly — every action is recorded there.</li>
+        <li>Review the agent&apos;s activity log regularly. Every action is recorded there.</li>
       </ul>
 
       <h2>5. Trials, billing and cancellation</h2>

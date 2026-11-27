@@ -8,10 +8,10 @@ function resolveSiteUrl() {
 export const site = {
   name: "InboxAgent",
   url: resolveSiteUrl(),
-  title: "InboxAgent — Wake up to inbox zero",
+  title: "InboxAgent | Wake up to inbox zero",
   tagline: "The AI support agent that works the night shift.",
   description:
-    "InboxAgent answers, refunds and resolves around 70% of your customer support tickets on its own — following your policies, in your brand's voice, around the clock. Everything else lands as a ready-to-send draft.",
+    "InboxAgent answers, refunds and resolves around 70% of your customer support tickets on its own. It follows your policies, writes in your brand's voice and works around the clock. Everything else lands as a ready-to-send draft.",
 } as const;
 
 export const NAV_LINKS = [

@@ -38,7 +38,7 @@ export const TICKETS: Ticket[] = [
     channel: "Email",
     subject: "Where is my order??",
     message:
-      "Hi! I ordered the Ridge daypack last Monday (#4471) and tracking hasn't moved in 3 days. I need it for a trip on Saturday — can you check?",
+      "Hi! I ordered the Ridge daypack last Monday (#4471) and tracking hasn't moved in 3 days. I need it for a trip on Saturday. Can you check?",
     order: "#4471",
     minute: 0,
     steps: [
@@ -48,7 +48,7 @@ export const TICKETS: Ticket[] = [
       { icon: "policy", label: "Arrives before Saturday", detail: "No credit needed · auto-reply allowed", tone: "ok" },
     ],
     reply:
-      "Hi Sarah! Good news — your Ridge daypack is with UPS in Columbus and arrives Thursday, two days before your trip. Live tracking: ups.com/1Z84A0. I'll keep an eye on it for you. — Maya, Fernhill",
+      "Hi Sarah! Good news: your Ridge daypack is with UPS in Columbus and arrives Thursday, two days before your trip. Live tracking: ups.com/1Z84A0. I'll keep an eye on it for you. Cheers, Maya",
     outcome: "resolved",
     seconds: 12,
   },
@@ -66,10 +66,10 @@ export const TICKETS: Ticket[] = [
       { icon: "intent", label: "Intent: damaged item", detail: "Refund request · 96% confidence" },
       { icon: "brand", brand: "shopify", label: "Found order #4398", detail: "Canvas tote · $42.00 · delivered 9 days ago" },
       { icon: "policy", label: "Refunds ≤ $50 within 30 days", detail: "Auto-approve · no return needed", tone: "ok" },
-      { icon: "brand", brand: "stripe", label: "Refunded $42.00", detail: "Visa •• 4242 · 3–5 business days" },
+      { icon: "brand", brand: "stripe", label: "Refunded $42.00", detail: "Visa •• 4242 · 3 to 5 business days" },
     ],
     reply:
-      "Daniel, I'm sorry — a strap should never give out after two uses. I've refunded the full $42.00 to your Visa (3–5 days to show up), and there's no need to send the tote back. — Maya, Fernhill",
+      "Daniel, I'm sorry. A strap should never give out after two uses. I've refunded the full $42.00 to your Visa (3 to 5 days to show up), and there's no need to send the tote back. Cheers, Maya",
     outcome: "resolved",
     seconds: 16,
     refund: 42,
@@ -91,7 +91,7 @@ export const TICKETS: Ticket[] = [
       { icon: "brand", brand: "shopify", label: "Exchange created", detail: "Size M reserved · label emailed" },
     ],
     reply:
-      "Hi Priya! Done — a medium is reserved for you and a prepaid return label is in your inbox. Drop the small at any UPS point and we'll ship the M the same day. — Maya, Fernhill",
+      "Hi Priya! Done: a medium is reserved for you and a prepaid return label is in your inbox. Drop the small at any UPS point and we'll ship the M the same day. Cheers, Maya",
     outcome: "resolved",
     seconds: 11,
   },
@@ -113,7 +113,7 @@ export const TICKETS: Ticket[] = [
       { icon: "brand", brand: "shopify", label: "Shipping address updated", detail: "18 Kestrel Road, Leeds LS6 2AB" },
     ],
     reply:
-      "Hi Tom — caught it in time! Order #4520 will now ship to 18 Kestrel Road, Leeds LS6 2AB this morning. Tracking lands in your inbox as soon as it leaves us. — Maya, Fernhill",
+      "Hi Tom, caught it in time! Order #4520 will now ship to 18 Kestrel Road, Leeds LS6 2AB this morning. Tracking lands in your inbox as soon as it leaves us. Cheers, Maya",
     outcome: "resolved",
     seconds: 9,
   },
@@ -135,7 +135,7 @@ export const TICKETS: Ticket[] = [
       { icon: "draft", label: "Drafted reply · flagged urgent", detail: "Waiting for your approval", tone: "warn" },
     ],
     reply:
-      "Rachel, I'm sorry you've had to chase us three times — that's on us, not you. I've escalated your $186 refund for order #4415 and a teammate will confirm it first thing this morning.",
+      "Rachel, I'm sorry you've had to chase us three times. That's on us, not you. I've escalated your $186 refund for order #4415 and a teammate will confirm it first thing this morning.",
     outcome: "draft",
     seconds: 14,
   },

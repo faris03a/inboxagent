@@ -11,7 +11,7 @@ export default function CTABand({
     { text: "Start tonight." },
     { text: "Wake up to inbox zero.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
   ],
-  body = "14 days free on the Growth plan. Shadow mode from night one — nothing is sent until you say so.",
+  body = "14 days free on the Growth plan. Shadow mode from night one, so nothing is sent until you say so.",
 }: {
   kicker?: string;
   segments?: Segment[];

@@ -12,7 +12,7 @@ const CASES = [
     mark: <span className="font-serif text-[22px] italic">Lumen &amp; Co.</span>,
     kind: "Skincare · Shopify",
     quote:
-      "We used to wake up to sixty angry emails. Now we wake up to a summary. InboxAgent closes three out of four tickets before anyone on our team is awake — and our CSAT went up, not down.",
+      "We used to wake up to sixty angry emails. Now we wake up to a summary. InboxAgent closes three out of four tickets before anyone on our team is awake, and our CSAT went up, not down.",
     person: "Priya Raman",
     role: "Founder",
     initials: "PR",

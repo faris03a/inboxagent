@@ -137,7 +137,7 @@ export default function ContactFlow({
             </h2>
             <p className="mt-2.5 text-[15px] leading-relaxed text-muted">
               It&apos;s with the team. We&apos;ll reply to <span className="font-medium text-fg">{email}</span> within one
-              business day — written by a person, promise.
+              business day. Written by a person, promise.
             </p>
             <button
               type="button"

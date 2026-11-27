@@ -26,7 +26,7 @@ export default function HowItWorksPage() {
           { text: "autopilot", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
           { text: "in an afternoon." },
         ]}
-        intro="No migration, no training course, no consultants. Five steps — and you stay in control of every one of them."
+        intro="No migration, no training course, no consultants. Five steps, and you stay in control of every one of them."
       >
         <dl className="mt-12 grid max-w-[720px] grid-cols-3 gap-6 border-t border-fg/10 pt-8">
           {QUICK.map((q) => (

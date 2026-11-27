@@ -20,7 +20,7 @@ export default function SecurityPage() {
           { text: "Enterprise-grade security." },
           { text: "Startup-grade setup.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
         ]}
-        intro="Your customers trust you with their orders, addresses and payment details. Here's exactly how we protect that trust — and how you stay in control of what the agent can do."
+        intro="Your customers trust you with their orders, addresses and payment details. Here's exactly how we protect that trust, and how you stay in control of what the agent can do."
       >
         <ul className="mt-10 flex flex-wrap gap-2">
           {BADGES.map((b) => (

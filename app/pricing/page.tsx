@@ -21,7 +21,7 @@ export default function PricingPage() {
           { text: "Costs less than one hire." },
           { text: "Works all three shifts.", className: "font-serif font-normal italic tracking-[-0.02em] text-accent" },
         ]}
-        intro="Pay for the tickets the agent handles — not for the people on your team. Every plan starts with a 14-day free trial, no credit card."
+        intro="Pay for the tickets the agent handles, not for the people on your team. Every plan starts with a 14-day free trial, no credit card."
       />
       <section className="day bg-bg pb-8" aria-label="Plans">
         <div className="mx-auto max-w-site px-5 sm:px-8">

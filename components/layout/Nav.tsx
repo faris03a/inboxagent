@@ -58,7 +58,7 @@ export default function Nav() {
             : "border-white/[0.06] bg-[#0C0D12]/45 backdrop-blur-md"
         )}
       >
-        <Link href="/" aria-label="InboxAgent — home" className="rounded-full">
+        <Link href="/" aria-label="InboxAgent home" className="rounded-full">
           <Logo />
         </Link>
 

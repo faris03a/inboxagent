@@ -4,7 +4,7 @@ import LegalPage from "@/components/shared/LegalPage";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "How InboxAgent collects, uses and protects personal data — in plain English.",
+  description: "How InboxAgent collects, uses and protects personal data, in plain English.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -40,7 +40,7 @@ export default function PrivacyPage() {
 
       <h2>Where it lives and for how long</h2>
       <p>
-        Data is encrypted in transit (TLS 1.3) and at rest (AES-256), hosted in the US or — on Scale — the EU.
+        Data is encrypted in transit (TLS 1.3) and at rest (AES-256), hosted in the US or, on the Scale plan, in the EU.
         You choose a retention period between 30 days and 7 years, and can delete any customer&apos;s data at any time.
       </p>
 

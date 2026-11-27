@@ -11,7 +11,7 @@ const ITEMS: QA[] = [
   },
   {
     q: "Is the free trial really free?",
-    a: "Yes. 14 days on the full Growth plan, no credit card, no auto-charge. At the end you pick a plan or your workspace pauses — your data stays put for 30 days.",
+    a: "Yes. 14 days on the full Growth plan, no credit card, no auto-charge. At the end you pick a plan or your workspace pauses, and your data stays put for 30 days.",
   },
   {
     q: "Do you charge per seat?",

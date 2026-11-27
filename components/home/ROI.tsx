@@ -140,7 +140,7 @@ export default function ROI() {
               </p>
               {savings === 0 && (
                 <p className="mt-3 text-[13.5px] text-warn">
-                  At this volume you win on reply time more than on cost — still worth it at 2 AM.
+                  At this volume you win on reply time more than on cost. Still worth it at 2 AM.
                 </p>
               )}
 

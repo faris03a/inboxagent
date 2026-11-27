@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: site.title,
-    template: "%s — InboxAgent",
+    template: "%s | InboxAgent",
   },
   description: site.description,
   applicationName: site.name,

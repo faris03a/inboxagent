@@ -214,11 +214,11 @@ function ShadowVignette({ active }: { active: boolean }) {
       <div className="grid grid-cols-2 gap-2.5 text-[12.5px] leading-relaxed">
         <div className="rounded-xl bg-fg/[0.05] p-3">
           <div className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Your team sent</div>
-          <p className="mt-1.5">Hi Sarah — it&apos;s on the way with UPS and should arrive Thursday. Tracking: ups.com/1Z84A0</p>
+          <p className="mt-1.5">Hi Sarah, it&apos;s on the way with UPS and should arrive Thursday. Tracking: ups.com/1Z84A0</p>
         </div>
         <div className="rounded-xl bg-accent/10 p-3">
           <div className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#B83A10]">Agent drafted</div>
-          <p className="mt-1.5">Hi Sarah! It&apos;s with UPS in Columbus and arrives Thursday — before your trip. Tracking: ups.com/1Z84A0</p>
+          <p className="mt-1.5">Hi Sarah! It&apos;s with UPS in Columbus and arrives Thursday, before your trip. Tracking: ups.com/1Z84A0</p>
         </div>
       </div>
       <div className="mt-5 space-y-2.5">
@@ -310,7 +310,7 @@ const STEPS = [
   {
     title: "Connect your channels",
     time: "2 minutes",
-    body: "Two-click OAuth for Gmail, Outlook, Zendesk, Gorgias, Intercom, Help Scout or Front — plus Shopify and Stripe so the agent can see orders and payments.",
+    body: "Two-click OAuth for Gmail, Outlook, Zendesk, Gorgias, Intercom, Help Scout or Front. Add Shopify and Stripe so the agent can see orders and payments.",
     bullets: ["Read & draft permissions only until you go live", "Works alongside your current helpdesk", "No code, DNS or IT ticket"],
     Vignette: ConnectVignette,
   },
@@ -330,7 +330,7 @@ const STEPS = [
   },
   {
     title: "Run it in shadow mode",
-    time: "1–7 nights",
+    time: "1 to 7 nights",
     body: "The agent drafts a reply for every ticket and sends nothing. Each morning you get a report comparing its drafts with what your team actually sent.",
     bullets: ["Approve, edit or reject any draft", "Every correction makes it better", "Promote intents when the match rate is high"],
     Vignette: ShadowVignette,
@@ -338,7 +338,7 @@ const STEPS = [
   {
     title: "Go live, one intent at a time",
     time: "When you're ready",
-    body: "Flip the safe intents to autopilot and watch first-reply time drop from hours to seconds — while the hard tickets still come to you, already drafted.",
+    body: "Flip the safe intents to autopilot and watch first-reply time drop from hours to seconds. The hard tickets still come to you, already drafted.",
     bullets: ["Kill switch in Slack and the dashboard", "Every action logged and reversible", "Weekly quality reviews with real examples"],
     Vignette: LiveVignette,
   },

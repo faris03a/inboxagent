@@ -35,7 +35,7 @@ export default function Hero() {
             <span className="rounded-full bg-accent/15 px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-accent">
               New
             </span>
-            <span className="truncate">Refunds, exchanges & address edits — handled end to end</span>
+            <span className="truncate">Refunds, exchanges & address edits, handled end to end</span>
           </span>
         </motion.div>
 
@@ -59,9 +59,9 @@ export default function Hero() {
             transition={{ delay: 0.45, duration: 0.9, ease: EASE }}
             className="max-w-[580px] text-pretty text-[17px] leading-[1.6] text-fg/70 sm:text-[19px]"
           >
-            InboxAgent answers, refunds and resolves around 70% of your support tickets on its own — following your
-            policies, in your brand&apos;s voice, at 2&nbsp;AM as well as 2&nbsp;PM. Everything else waits for you as a
-            ready-to-send draft.
+            InboxAgent answers, refunds and resolves around 70% of your support tickets on its own. It follows your
+            policies, writes in your brand&apos;s voice and works at 2&nbsp;AM as well as 2&nbsp;PM. Everything else
+            waits for you as a ready-to-send draft.
           </motion.p>
 
           <motion.div

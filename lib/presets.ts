@@ -36,14 +36,14 @@ export const PRESETS: Preset[] = [
     brands: ["shopify", "stripe", "aftership", "gmail"],
     sample: {
       customer: "My order #4471 hasn't moved in 3 days?",
-      reply: "Good news — it's with UPS in Columbus and arrives Thursday. Here's live tracking: ups.com/1Z84A0.",
+      reply: "Good news! It's with UPS in Columbus and arrives Thursday. Here's live tracking: ups.com/1Z84A0.",
     },
   },
   {
     id: "subscription",
     name: "Subscription Box",
     category: "Subscriptions",
-    tagline: "Skips, swaps, pauses and failed payments — with save offers built in.",
+    tagline: "Skips, swaps, pauses and failed payments, with save offers built in.",
     automation: 68,
     intents: [
       { label: "Skip or pause a box", mode: "Auto" },
@@ -57,14 +57,14 @@ export const PRESETS: Preset[] = [
     brands: ["shopify", "stripe", "klarna", "gmail"],
     sample: {
       customer: "Can I skip next month? I'm travelling.",
-      reply: "Done — December's box is skipped and you won't be charged. Your next box ships January 8.",
+      reply: "Done! December's box is skipped and you won't be charged. Your next box ships January 8.",
     },
   },
   {
     id: "saas",
     name: "B2B SaaS",
     category: "Software",
-    tagline: "Billing, seats, invoices and how-to questions — bugs routed to engineering.",
+    tagline: "Billing, seats, invoices and how-to questions, with bugs routed to engineering.",
     automation: 58,
     intents: [
       { label: "Invoice & receipt requests", mode: "Auto" },
@@ -78,21 +78,21 @@ export const PRESETS: Preset[] = [
     brands: ["stripe", "intercom", "slack", "notion"],
     sample: {
       customer: "Can I get last quarter's invoices for our accounting team?",
-      reply: "Of course — I've emailed all three invoices (July–September) to you and billing@acme.co as PDFs.",
+      reply: "Of course! I've emailed all three invoices (July to September) to you and billing@acme.co as PDFs.",
     },
   },
   {
     id: "marketplace",
     name: "Marketplace",
     category: "Commerce",
-    tagline: "Buyers, sellers and payouts — with careful handling of disputes.",
+    tagline: "Buyers, sellers and payouts, with careful handling of disputes.",
     automation: 52,
     intents: [
       { label: "Order status", mode: "Auto" },
       { label: "Payout timing", mode: "Auto" },
       { label: "Listing questions", mode: "Auto" },
       { label: "Seller verification", mode: "Draft" },
-      { label: "Buyer–seller dispute", mode: "Draft" },
+      { label: "Buyer-seller dispute", mode: "Draft" },
     ],
     policies: ["Never take sides in disputes automatically", "Payout questions answered from Stripe Connect", "Flag repeat offenders"],
     brands: ["stripe", "zendesk", "slack", "gmail"],
@@ -138,7 +138,7 @@ export const PRESETS: Preset[] = [
     brands: ["gmail", "whatsapp", "googledrive", "stripe"],
     sample: {
       customer: "Can I move my Thursday 3pm to Friday?",
-      reply: "Sure! Friday has 11:00, 14:30 and 16:00 open — reply with one and it's yours.",
+      reply: "Sure! Friday has 11:00, 14:30 and 16:00 open. Reply with one and it's yours.",
     },
   },
   {
@@ -158,7 +158,7 @@ export const PRESETS: Preset[] = [
     brands: ["zendesk", "stripe", "whatsapp", "messenger"],
     sample: {
       customer: "Can we push our kayak tour to Sunday?",
-      reply: "Done — you're booked for Sunday at 10:00, same group of four. Updated tickets are in your inbox.",
+      reply: "Done! You're booked for Sunday at 10:00, same group of four. Updated tickets are in your inbox.",
     },
   },
   {

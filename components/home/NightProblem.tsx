@@ -18,7 +18,7 @@ const OFF_HOURS = Math.round(
 
 const STATS = [
   { value: "9h 12m", label: "Median first reply when tickets wait for the morning shift." },
-  { value: "$2,400", label: "A month for one full-time support VA — before tools, training and turnover." },
+  { value: "$2,400", label: "A month for one full-time support VA, before tools, training and turnover." },
   { value: "3 weeks", label: "To get a new hire fluent in your refund policy. Then they move on." },
 ];
 
@@ -34,7 +34,7 @@ export default function NightProblem() {
           <div>
             <Reveal>
               <span className="kicker inline-flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-accent" /> 02:14 AM — meanwhile, in your inbox
+                <span className="h-1.5 w-1.5 rounded-full bg-accent" /> 02:14 AM · Meanwhile, in your inbox
               </span>
             </Reveal>
             <div id="problem-title">
@@ -49,7 +49,7 @@ export default function NightProblem() {
           </div>
           <Reveal delay={0.1}>
             <p className="max-w-[460px] text-[17px] leading-[1.65] text-fg/65">
-              Six in ten support emails land while your team is offline. Each one waits until somebody wakes up — and
+              Six in ten support emails land while your team is offline. Each one waits until somebody wakes up, and
               every hour it waits turns into refunds, chargebacks and one-star reviews.
             </p>
           </Reveal>
@@ -132,7 +132,7 @@ export default function NightProblem() {
                     withAgent ? "opacity-0" : "text-fg/60 opacity-100"
                   )}
                 >
-                  Your team&apos;s shift · 9–5
+                  Your team&apos;s shift · 9 to 5
                 </span>
               </div>
 

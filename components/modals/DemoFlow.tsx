@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 import { EMAIL_RE, submitLead } from "@/lib/submit";
 import { Choice, FormError, Honeypot, StepDots, SubmitButton, TextArea, TextField, panelMotion, useStepFocus } from "./Field";
 
-const SLOT_MINUTES = Array.from({ length: 16 }, (_, i) => 9 * 60 + i * 30); // 9:00 – 16:30
+const SLOT_MINUTES = Array.from({ length: 16 }, (_, i) => 9 * 60 + i * 30); // 9:00 to 16:30
 
 function businessDays(count: number) {
   const days: Date[] = [];

@@ -74,7 +74,7 @@ function DataFlow() {
                   <History size={16} className="text-accent" /> Every read and action written to an audit log
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Database size={16} className="text-accent" /> Hosted in the US or EU — your choice
+                  <Database size={16} className="text-accent" /> Hosted in the US or EU, your choice
                 </li>
               </ul>
               <div className="mt-6 rounded-xl border border-fg/10 bg-fg/[0.04] p-3.5 font-mono text-[11.5px] leading-relaxed text-fg/70">
@@ -102,8 +102,8 @@ function DataFlow() {
 const SPEC = [
   { k: "Compliance", v: "SOC 2 Type II (annual audit) · GDPR · CCPA. DPA and sub-processor list available on request." },
   { k: "Encryption", v: "TLS 1.3 in transit. AES-256 at rest. Customer-managed keys on the Scale plan." },
-  { k: "Data residency", v: "US by default. EU (Frankfurt) available on Scale — data never leaves the region." },
-  { k: "Model training", v: "None. Your content is never used to train general-purpose models — ours or any provider's." },
+  { k: "Data residency", v: "US by default. EU (Frankfurt) available on Scale, and data never leaves the region." },
+  { k: "Model training", v: "None. Your content is never used to train general-purpose models, ours or any provider's." },
   { k: "Access control", v: "SSO / SAML, SCIM provisioning, role-based permissions and mandatory 2FA for staff." },
   { k: "Retention", v: "You choose: 30 days to 7 years. Delete a customer's data on request with one API call." },
   { k: "Testing", v: "Annual third-party penetration test and a continuously running bug bounty." },
@@ -111,7 +111,7 @@ const SPEC = [
 ];
 
 const GUARDRAILS = [
-  { icon: Sliders, t: "Spending caps", d: "Per-ticket and per-day limits on refunds and credits. The agent can't exceed them — it can only draft." },
+  { icon: Sliders, t: "Spending caps", d: "Per-ticket and per-day limits on refunds and credits. The agent can't exceed them. Above a cap it can only draft." },
   { icon: Shield, t: "Approval rules", d: "Any intent, amount, customer tag or keyword can require a human before anything is sent." },
   { icon: Key, t: "Least privilege", d: "Read-only until you go live, then only the actions you enable. Scopes are visible and revocable." },
   { icon: Pause, t: "Kill switch", d: "Pause the agent instantly from Slack or the dashboard. Tickets fall back to your team untouched." },
@@ -187,7 +187,7 @@ export default function SecurityContent() {
                   Need the paperwork?
                 </h2>
                 <p className="mt-3 max-w-[540px] text-[16px] leading-relaxed text-fg/65">
-                  SOC 2 Type II report, latest pen-test summary, DPA and sub-processor list — shared under NDA, usually
+                  SOC 2 Type II report, latest pen-test summary, DPA and sub-processor list, shared under NDA and usually
                   the same day.
                 </p>
               </div>
